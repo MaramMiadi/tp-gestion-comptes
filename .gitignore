@@ -1,0 +1,18 @@
+# Fichiers compilés Java
+*.class
+*.jar
+
+# Dossiers d'IDE
+.idea/
+.vscode/
+*.iml
+target/
+out/
+
+# Fichiers temporaires / logs
+*.log
+*.tmp
+
+# Fichiers de base de données locaux (optionnel)
+*.sql
+*.bak
